@@ -1,0 +1,9 @@
+<html>
+<head>
+</head>
+<body>
+r=1文字書き換え<br>
+cw=単語を書き換え<br>
+dw=単語を削除<br>
+</body>
+</html>
