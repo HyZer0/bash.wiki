@@ -1,4 +1,4 @@
-<pre><code></pre>#!/bin/bash<br>
+#!/bin/bash<br>
 <br>
 USER="<Use Name>"<br>
 HOST="<Host Name>"<br>
@@ -13,4 +13,3 @@ expect \"password:\"<br>
 send \"${PASSWORD}\n\"<br>
 interact<br>
 "
-</code>
