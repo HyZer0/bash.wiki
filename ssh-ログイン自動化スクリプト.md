@@ -10,9 +10,9 @@
 
 #!/bin/bash<br>
 <br>
-USER="<Use Name>"<br>
-HOST="<Host Name>"<br>
-PASSWORD="<Password>"<br>
+USER="\<Use Name\>"<br>
+HOST="\<Host Name\>"<br>
+PASSWORD="\<Password\>"<br>
 <br>
 echo 'Connecting...'<br>
 <br>
