@@ -1,6 +1,4 @@
-":"は引数有り無しを判断している<br>
-<br>
-getopts n:u: OPT 2> /dev/null<br>
+getopts :n:u: OPT 2> /dev/null<br>
 　　　case $OPT in<br>
 　　　　　n) echo '${1}'=${1}<br>
 　　　　　　　echo '${2}'=${2}<br>
