@@ -1,3 +1,5 @@
+#!/bin/bash
+
 getopts :n:u: OPT 2> /dev/null<br>
 　　　case $OPT in<br>
 　　　　　n) echo '${1}'=${1}<br>
