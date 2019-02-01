@@ -2,3 +2,6 @@
     ```shell
     stat --format='%a %n'　./*
     ```
+
+* statの細かいオプションは以下を確認  
+⇒ http://www.atmarkit.co.jp/ait/articles/1706/29/news027.html
